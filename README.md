@@ -1,4 +1,4 @@
-# 🌱 Organização Solidária — Projeto Final (Atividade 04)
+#🌱 Organização Solidária — Projeto Final (Atividade 04)
 ## 🧭 Objetivos
 
 Repositório: https://github.com/jaqueline-silvajf/Site-Ong-04Final <br>
