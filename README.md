@@ -11,4 +11,4 @@ Validação e máscaras automáticas, SPA, localStorage, renderização dinâmic
 ## 🔧 Produção
 Minificação e otimização total, compatível com GitHub Pages.
 ## 👤 Autor
-Ronaldo Cesar — Atividade 04 | Desenvolvimento Web — Outubro/2025
+Jaqueline Silva — Atividade 04 | Desenvolvimento Web — Outubro/2025
