@@ -1,5 +1,9 @@
 # 🌱 Organização Solidária — Projeto Final (Atividade 04)
 ## 🧭 Objetivos
+
+Repositório: https://github.com/jaqueline-silvajf/Site-Ong-04Final <br>
+Site da Página: https://jaqueline-silvajf.github.io/Site-Ong-04Final/index.min.html
+
 Entrega final com versionamento Git, acessibilidade WCAG 2.1 e otimização de produção.
 Inclui HTML, CSS e JS minificados e documentação técnica completa.
 ## 🚀 Estrutura
